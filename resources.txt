@@ -1,0 +1,5 @@
+Previous Audit Reports; https://github.com/code-423n4/2025-09-succinct/tree/main/audits
+
+Documentation: https://hackmd.io/@rkm0959/HJjChD1iex and https://hackmd.io/@rkm0959/rydiLQaqel
+
+Project Repository: https://github.com/code-423n4/2025-09-succinct
